@@ -184,4 +184,3 @@ def query_one(sql, params=()):
     return rows[0] if rows else None
 #We use this when we need first val like customer id or order id or ticket id. 
 # It returns the first row of the query result or None if there are no results.
-
